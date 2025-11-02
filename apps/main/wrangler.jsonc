@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pop-main",
+  "compatibility_date": "2025-04-04",
+  "main": "./workers/app.ts",
+  "vars": {
+    "VALUE_FROM_CLOUDFLARE": "Hello from Cloudflare"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SESSION_KV",
+      "preview_id": "15eb3d47d4184a668aff38d30d325d5a",
+      "id": "your_production_kv_namespace_id"
+    }
+  ]
+}

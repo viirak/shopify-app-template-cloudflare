@@ -1,0 +1,16 @@
+{
+  "name": "plumpi",
+  "devDependencies": {
+    "@biomejs/biome": "2.2.0",
+    "@cloudflare/workers-types": "^4.20251014.0",
+    "@shopify/cli": "^3.59.3",
+    "turbo": "^2.5.8",
+    "wrangler": "^4.45.1"
+  },
+  "packageManager": "bun@1.0.6",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
